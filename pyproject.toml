@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linux-hwp-plugin-latex"
+version = "0.1.0"
+description = "External LaTeX conversion plugin for linux-hwp"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "linux-hwp contributors" }]
+dependencies = []
+
+[project.entry-points."linux_hwp.plugins"]
+latex_converter = "linux_hwp_plugin_latex.plugin:LatexConversionPlugin"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
